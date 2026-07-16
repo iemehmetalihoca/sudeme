@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#09080d" />
+  <meta name="description" content="Sude için hazırlanmış sinematik doğum günü deneyimi." />
+  <title>Sude’ye — Bir Aşk Filmi</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <noscript>Bu deneyimi görüntülemek için JavaScript açık olmalı.</noscript>
+
+  <div id="preloader" class="preloader" aria-live="polite">
+    <div class="preloader__heart" aria-hidden="true">♥</div>
+    <p>Sude için bir dünya hazırlanıyor…</p>
+    <div class="preloader__line"><span></span></div>
+  </div>
+
+  <div id="filmGrain" class="film-grain" aria-hidden="true"></div>
+  <canvas id="starCanvas" class="star-canvas" aria-hidden="true"></canvas>
+  <div id="cursorGlow" class="cursor-glow" aria-hidden="true"></div>
+
+  <header class="topbar">
+    <a class="brand" href="#hero" aria-label="Başa dön">
+      <span class="brand__mark">M</span>
+      <span class="brand__line"></span>
+      <span class="brand__mark">S</span>
+    </a>
+    <div class="topbar__actions">
+      <button id="songBadge" class="song-badge song-badge--button" type="button" aria-live="polite" aria-label="Bizim şarkımızı çal veya durdur" title="Bizim şarkımızı çal">
+        <span class="song-badge__label">BİZİM ŞARKIMIZ</span>
+        <strong id="songTitle">Seni Gördüm Rüyamda</strong>
+      </button>
+      <button id="soundButton" class="sound-button" type="button" aria-pressed="false" aria-label="Bizim şarkımızı çal veya durdur" title="Bizim şarkımızı çal">
+        <span></span><span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <aside class="chapter-nav" aria-label="Bölüm navigasyonu">
+    <a href="#hero" class="is-active" data-label="Başlangıç"><span></span></a>
+    <a href="#story" data-label="Hikâyemiz"><span></span></a>
+    <a href="#gallery" data-label="Anılar"><span></span></a>
+    <a href="#poem" data-label="Şiir"><span></span></a>
+    <a href="#letter" data-label="Mektup"><span></span></a>
+    <a href="#finale" data-label="Final"><span></span></a>
+  </aside>
+
+  <main>
+    <section id="hero" class="hero scene" data-scene="0">
+      <div class="hero__media" aria-hidden="true">
+        <img id="heroImage" src="" alt="" fetchpriority="high" />
+        <div class="hero__veil"></div>
+      </div>
+      <div class="hero__aurora" aria-hidden="true"></div>
+      <div class="hero__content container">
+        <p id="heroEyebrow" class="eyebrow reveal"></p>
+        <h1 id="heroTitle" class="display-title reveal"></h1>
+        <p id="heroSubtitle" class="hero__subtitle reveal"></p>
+        <div class="hero__actions reveal">
+          <a class="primary-button magnetic" href="#story">Hikâyemize gir <span>↘</span></a>
+          <button id="playFilm" class="text-button" type="button">Filmi başlat <span>▶</span></button>
+        </div>
+      </div>
+      <div class="hero__meta">
+        <div>
+          <span class="meta-label">BİRLİKTE GEÇEN ZAMAN</span>
+          <strong id="daysTogether">—</strong>
+        </div>
+      </div>
+      <a href="#story" class="scroll-cue" aria-label="Aşağı kaydır">
+        <span>Kaydır</span><i></i>
+      </a>
+    </section>
+
+    <section id="story" class="story scene section-space" data-scene="1">
+      <div class="container story__grid">
+        <div class="section-index reveal">01 / HİKÂYEMİZ</div>
+        <div>
+          <h2 id="introTitle" class="section-title reveal"></h2>
+          <p id="introBody" class="lead-copy reveal"></p>
+        </div>
+      </div>
+      <div id="timeline" class="timeline container"></div>
+    </section>
+
+    <section id="gallery" class="gallery scene" data-scene="2">
+      <div class="gallery__sticky">
+        <div class="container gallery__heading">
+          <div class="section-index reveal">02 / BİZDEN KALAN IŞIKLAR</div>
+          <h2 class="section-title reveal">Birlikte çekilmiş her fotoğraf,<br />zamanın bizi unutmaması için.</h2>
+        </div>
+        <div id="memoryTrack" class="memory-track" aria-label="Anı galerisi"></div>
+        <div class="gallery__hint"><span>Aşağı kaydır · Anılar birbirine karışsın</span><i></i></div>
+      </div>
+    </section>
+
+    <section id="poem" class="poem scene section-space" data-scene="3">
+      <div class="poem__glow" aria-hidden="true"></div>
+      <div class="container poem__grid">
+        <div>
+          <div class="section-index reveal">03 / SANA YAZILANLAR</div>
+          <h2 class="section-title reveal">Bazı hisler cümleye sığmaz.<br />Yine de sana doğru yazılır.</h2>
+        </div>
+        <div class="poem-card reveal">
+          <div class="poem-card__top"><span>MEHMET ALİ → SUDE</span></div>
+          <div id="poemText" class="poem-text"></div>
+          <button id="replayPoem" class="text-button poem-replay" type="button">Yeniden yaz <span>↻</span></button>
+        </div>
+      </div>
+      <div id="quoteRail" class="quote-rail" aria-label="Aşk sözleri"></div>
+    </section>
+
+    <section id="reasons" class="reasons scene section-space" data-scene="4">
+      <div class="container reasons__grid">
+        <div class="reasons__copy">
+          <div class="section-index reveal">04 / SENİ SEVMEMİN SEBEPLERİ</div>
+          <h2 class="section-title reveal">Saymayı bıraktığım yerde<br />sonsuzluk başlıyor.</h2>
+          <p class="lead-copy reveal">Her dokunuşunda sana ait başka bir sebep açılır.</p>
+        </div>
+        <button id="reasonCard" class="reason-card reveal" type="button" aria-live="polite">
+          <span id="reasonNumber" class="reason-card__number">01</span>
+          <span id="reasonText" class="reason-card__text"></span>
+          <span class="reason-card__action">Başka bir sebep için dokun <i>↻</i></span>
+        </button>
+      </div>
+    </section>
+
+    <section id="letter" class="letter scene section-space" data-scene="5">
+      <div class="container letter__layout">
+        <div class="letter__intro">
+          <div class="section-index reveal">05 / SANA BİR MEKTUP</div>
+          <h2 class="section-title reveal">Kelimelerimi aç.</h2>
+          <p class="lead-copy reveal">Bu zarf, söylemek isteyip de bazen eksik bıraktığım her şey için.</p>
+        </div>
+        <button id="envelope" class="envelope reveal" type="button" aria-expanded="false">
+          <span class="envelope__back"></span>
+          <span class="envelope__paper"><strong>Sude’me</strong><small>Açmak için dokun</small></span>
+          <span class="envelope__front"></span>
+          <span class="envelope__flap"></span>
+          <span class="envelope__seal">M<span>♥</span>S</span>
+        </button>
+      </div>
+      <dialog id="letterDialog" class="letter-dialog">
+        <button id="closeLetter" class="dialog-close" type="button" aria-label="Mektubu kapat">×</button>
+        <article class="paper">
+          <p class="paper__date">Doğduğun güne, kalbimde biriken bütün sevgimle…</p>
+          <h3 id="letterTitle"></h3>
+          <div id="letterParagraphs"></div>
+          <p id="letterSign" class="paper__sign"></p>
+        </article>
+      </dialog>
+    </section>
+
+    <section id="finale" class="finale scene" data-scene="6">
+      <div class="finale__art" aria-hidden="true"><img id="finaleArt" src="" alt="" /></div>
+      <div class="finale__rings" aria-hidden="true"><i></i><i></i><i></i></div>
+      <div class="container finale__content">
+        <p class="eyebrow reveal">VE ŞİMDİ, EN GÜZEL SAHNE</p>
+        <h2 id="finaleTitle" class="finale__title reveal"></h2>
+        <p id="finaleText" class="finale__text reveal"></p>
+        <button id="heartButton" class="heart-button reveal" type="button">
+          <span class="heart-button__icon">♥</span>
+          <span id="finaleButtonText"></span>
+        </button>
+        <p id="finalMessage" class="final-message" aria-live="polite"></p>
+      </div>
+      <canvas id="confettiCanvas" class="confetti-canvas" aria-hidden="true"></canvas>
+      <footer>
+        <span id="footerNames"></span>
+      </footer>
+    </section>
+  </main>
+
+  <div id="photoModal" class="photo-modal" role="dialog" aria-modal="true" aria-label="Fotoğraf görüntüleyici" hidden>
+    <button id="closePhoto" type="button" aria-label="Fotoğrafı kapat">×</button>
+    <img id="modalImage" src="" alt="" />
+    <div><span id="modalKicker"></span><strong id="modalTitle"></strong></div>
+  </div>
+
+  <audio id="ourSong" preload="metadata" loop playsinline></audio>
+
+  <script src="content.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1600">
+  <defs><linearGradient id="g" x2="0" y2="1"><stop stop-color="#82a6b8"/><stop offset=".55" stop-color="#dd9d82"/><stop offset="1" stop-color="#233047"/></linearGradient></defs>
+  <rect width="1200" height="1600" fill="url(#g)"/>
+  <circle cx="600" cy="690" r="250" fill="#ffe5c9" opacity=".48"/>
+  <path d="M0 1080 Q180 1000 360 1085 T720 1080 T1200 1060V1600H0Z" fill="#253143" opacity=".8"/>
+  <path d="M0 1200 Q250 1125 520 1210 T1200 1160V1600H0Z" fill="#131018"/>
+  <g fill="#0c0a0d"><circle cx="530" cy="970" r="72"/><path d="M460 1040h142l45 310H415z"/><circle cx="680" cy="965" r="70"/><path d="M612 1034h140l45 316H570z"/></g>
+  <text x="70" y="1490" fill="#fff" font-family="Georgia,serif" font-size="54">Biz</text>
+  <text x="72" y="1540" fill="#f6d0d8" font-family="Arial" font-size="18" letter-spacing="5">ÖRNEK FOTOĞRAF</text>
+</svg>

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1600">
+  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#25141d"/><stop offset=".45" stop-color="#7d263e"/><stop offset="1" stop-color="#e08e7f"/></linearGradient></defs>
+  <rect width="1200" height="1600" fill="url(#g)"/>
+  <path d="M0 1220 Q300 1100 600 1210 T1200 1120V1600H0Z" fill="#100a10"/>
+  <g fill="#0b080c"><circle cx="470" cy="910" r="86"/><path d="M390 995h170l42 340H340z"/><circle cx="720" cy="910" r="86"/><path d="M640 995h170l50 340H590z"/><path d="M525 900 Q600 790 670 900" fill="none" stroke="#0b080c" stroke-width="42" stroke-linecap="round"/></g>
+  <text x="70" y="1490" fill="#fff" font-family="Georgia,serif" font-size="54">Sonsuz</text>
+  <text x="72" y="1540" fill="#f6d0d8" font-family="Arial" font-size="18" letter-spacing="5">ÖRNEK FOTOĞRAF</text>
+</svg>

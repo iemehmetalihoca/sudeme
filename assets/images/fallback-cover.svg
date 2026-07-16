@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 2200">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#140b14"/><stop offset=".5" stop-color="#5d2539"/><stop offset="1" stop-color="#d49b8a"/></linearGradient>
+    <radialGradient id="sun"><stop stop-color="#ffe9cc"/><stop offset="1" stop-color="#e4a178" stop-opacity="0"/></radialGradient>
+    <filter id="blur"><feGaussianBlur stdDeviation="34"/></filter>
+  </defs>
+  <rect width="1600" height="2200" fill="url(#bg)"/>
+  <circle cx="1120" cy="780" r="420" fill="url(#sun)" filter="url(#blur)"/>
+  <path d="M0 1670 Q380 1560 760 1670 T1600 1630 V2200 H0Z" fill="#0c080d"/>
+  <g fill="#0b090c">
+    <ellipse cx="760" cy="1260" rx="120" ry="140"/>
+    <rect x="680" y="1370" width="165" height="420" rx="70"/>
+    <ellipse cx="955" cy="1280" rx="108" ry="130"/>
+    <path d="M885 1390 Q970 1330 1045 1410 L1100 1780 H850Z"/>
+    <path d="M815 1440 Q880 1500 940 1440" fill="none" stroke="#0b090c" stroke-width="62" stroke-linecap="round"/>
+  </g>
+  <text x="90" y="2050" fill="#f4e8e3" font-family="Georgia,serif" font-size="76">Sude’ye</text>
+  <text x="95" y="2110" fill="#f0bdc8" font-family="Arial,sans-serif" font-size="21" letter-spacing="8">ÖRNEK KAPAK — KENDİ FOTOĞRAFINI EKLE</text>
+</svg>
